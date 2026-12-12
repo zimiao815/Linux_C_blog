@@ -1,0 +1,15 @@
+{
+  "status": "draft_updated_and_verified",
+  "published": false,
+  "title": "fork 后变量地址相同，为什么修改互不影响？",
+  "verified_at": "2026-11-07T13:51:11.347053+00:00",
+  "local_article": "正文.md",
+  "draft_record": "wechat-draft.json",
+  "readback_record": "wechat-verification.json",
+  "experiment_platform": "macOS 14.8.8 x86_64 / Apple clang 16.0.0",
+  "linux_executed": false,
+  "next_topic": "fork 后的文件描述符",
+  "image_count": 3,
+  "body_image_method": "gpt-image-2",
+  "revision_record": "illustration-revision.json"
+}

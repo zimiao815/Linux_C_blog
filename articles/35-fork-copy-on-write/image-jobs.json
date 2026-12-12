@@ -1,0 +1,110 @@
+{
+  "jobs": [
+    {
+      "id": "20261107-060755-b71227",
+      "status": "done",
+      "op": "generate",
+      "name": "cover-35-cow",
+      "prompt_preview": "中文 Linux C 技术公众号封面，最终 PNG，900×383，宽高比约2.35:1。深藏蓝纸感背景，主体居中：左右两张独立的进程窗口卡片，每张卡片内部有同样位置的方格；左侧蓝色卡片的方格保持蓝色，右侧橙色卡片的方格被铅笔修改为橙色。用清晰简洁的技术编辑插画表达“相同布局，各自修改”，不要画连通两张卡片的写入箭头。细腻、克制、高对比，手机可读。只允许两处文字，直接由 AI 生成：左下「进程基础 · 第 2 期」，右下水印「公众号·理解力笔记」。不要标题、代码、其他文字、…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/cover-35-cow.png",
+      "started_at": "2026-11-07T06:07:55Z",
+      "finished_at": "2026-11-07T06:08:14Z",
+      "error": null
+    },
+    {
+      "id": "20261107-060755-f70c8a",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-cow-pages",
+      "prompt_preview": "生成中文技术教学图，米白底，深蓝字，蓝色代表父进程，橙色代表子进程。横向1600×1100，标签大且清晰，二维矩形与箭头，手机正文可读。标题「写时复制：虚拟地址不变，页表映射分开」。上下两幅独立场景，所有箭头准确，禁止把页面看成一个整数大小。 上半幅标题「写入前：这个私有页仍被共享」。左上蓝框「父进程」「虚拟地址 0x1000」向右到蓝框「自己的页表 PTE」「只读」再向右指向右侧唯一灰色大框「物理页 A」「变量值 10」。左下橙框「子进程」「虚拟地址 0x1000」向右到…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/img-cow-pages.png",
+      "started_at": "2026-11-07T06:07:55Z",
+      "finished_at": "2026-11-07T06:08:27Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-060950-3c918c",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-cow-pages",
+      "prompt_preview": "生成中文技术教学图，米白底，深蓝字，蓝色代表父进程，橙色代表子进程。横向1600×1100，标签大且清晰，二维矩形与箭头，手机正文可读。标题「写时复制：虚拟地址不变，页表映射分开」。上下两幅独立场景，所有箭头准确，禁止把页面看成一个整数大小。 上半幅标题「写入前：这个私有页仍被共享」。左上蓝框「父进程」「虚拟地址 0x1000」向右到蓝框「自己的页表 PTE」「只读」再向右指向右侧唯一灰色大框「物理页 A」「变量值 10」。左下橙框「子进程」「虚拟地址 0x1000」向右到…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/img-cow-pages.png",
+      "started_at": "2026-11-07T06:09:50Z",
+      "finished_at": "2026-11-07T06:10:21Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-134552-28dbf4",
+      "status": "done",
+      "op": "generate",
+      "name": "img-cow-before-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“写入前：共用物理页”。左右分层：左侧上下两个独立框“父进程”“子进程”，各标“虚拟地址 0x1000”；每框向右连接各自的“PTE：只读”，两个PTE分别用箭头指向右侧唯一的“物理页 A / 值 10”。页表区域标注“各自的 mm_struct → pgd → 页表（省略中间层级）”。底部小字“普通匿名私有页；地址与页面均为示意”…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/img-cow-before-ai.png",
+      "started_at": "2026-11-07T13:45:52Z",
+      "finished_at": "2026-11-07T13:46:15Z",
+      "error": null
+    },
+    {
+      "id": "20261107-134552-ddd370",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-cow-after-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“写入后：映射分离”。上下两条不交叉的路径：上行“父进程 / 虚拟地址 0x1000” → “PTE：只读” → 蓝色“物理页 A / 值 10”；下行“子进程 / 虚拟地址 0x1000” → “PTE：可写” → 橙色“物理页 B / 值 99”。A到B画一条虚线箭头，标“复制原内容，再写入”。底部“写保护异常 → 内核复制并更…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/img-cow-after-ai.png",
+      "started_at": "2026-11-07T13:45:52Z",
+      "finished_at": "2026-11-07T13:46:23Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-134729-05a4e0",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-cow-after-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“写入后：映射分离”。上下两条不交叉的路径：上行“父进程 / 虚拟地址 0x1000” → “PTE：只读” → 蓝色“物理页 A / 值 10”；下行“子进程 / 虚拟地址 0x1000” → “PTE：可写” → 橙色“物理页 B / 值 99”。A到B画一条虚线箭头，标“复制原内容，再写入”。底部“写保护异常 → 内核复制并更…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/img-cow-after-ai.png",
+      "started_at": "2026-11-07T13:47:29Z",
+      "finished_at": "2026-11-07T13:48:00Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-134830-772a3c",
+      "status": "done",
+      "op": "generate",
+      "name": "img-cow-after-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“写入后：映射分离”。两行框图：父进程（地址0x1000）→ PTE只读 → 物理页A（值10）；子进程（地址0x1000）→ PTE可写 → 物理页B（值99）。底部三步“写保护异常 → 复制原页并更新映射 → 完成写入”。注明“需要复制时的示意；虚拟地址不变”。",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/img-cow-after-ai.png",
+      "started_at": "2026-11-07T13:48:30Z",
+      "finished_at": "2026-11-07T13:48:54Z",
+      "error": null
+    }
+  ],
+  "cover_method": "gpt-image-2; resized without text overlay",
+  "diagram_method": "gpt-image-2; two AI-generated body diagrams replace historical Pillow fallback",
+  "previous_diagram_method": "Pillow fallback after two HTTP 504 responses",
+  "active_body_images": [
+    {
+      "name": "img-cow-before-ai",
+      "job_id": "20261107-134552-28dbf4",
+      "file": "img-cow-before-ai.png",
+      "method": "gpt-image-2 API generation; no programmatic drawing or text overlay",
+      "sha256": "8d541abe80a9708f7bdf8db4477df1941fad12f601feecfd8ee93e6d99d07d41"
+    },
+    {
+      "name": "img-cow-after-ai",
+      "job_id": "20261107-134830-772a3c",
+      "file": "img-cow-after-ai.png",
+      "method": "gpt-image-2 API generation; no programmatic drawing or text overlay",
+      "sha256": "c1b62c0815fe6ff39a6f453afe3b6f18a9fc103ea398e13d499214ca4ec5ec23"
+    }
+  ],
+  "superseded_body_images": [
+    "img-cow-pages.png"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "checks": {
+    "compiles_without_warnings": true,
+    "child_still_running_after_parent_exit": true,
+    "ps_ppid_changed": true,
+    "getppid_changed": true,
+    "no_zombie_after_child_exit": true,
+    "output_matches_article": true,
+    "article_code_matches_files": true
+  },
+  "environment": {
+    "platform": "macOS-14.8.8-x86_64-i386-64bit-Mach-O",
+    "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)",
+    "flags": "-std=c17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow -O0 -g"
+  },
+  "code_sha256": {
+    "orphan_demo": "24e3ecb410587420e9c55e562431fe9680ac5a8efd758ba1f7c78cc3d9b60de1"
+  },
+  "record": {
+    "compiler_stderr": "",
+    "parent_exit_code": 0,
+    "ps_after_parent_exit": "50347     1 S",
+    "stdout": "child 50347: parent is 50346\nparent 50346: exiting without waiting\nchild 50347: parent is 1 (original parent is gone)\n",
+    "new_parent": 1,
+    "new_parent_comm": "/sbin/launchd"
+  }
+}

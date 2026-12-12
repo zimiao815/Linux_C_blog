@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": {
+    "title": true,
+    "body_matches_local": true,
+    "remote_image_count_matches": true,
+    "cover_present": true,
+    "no_old_dependencies_or_guide": true,
+    "code_preserved": true,
+    "experiment_output": true,
+    "single_footer": true
+  },
+  "verified_at": "2026-11-11T23:18:40.819419+00:00"
+}

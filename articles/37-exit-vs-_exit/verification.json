@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-08T12:32:07.906688+00:00",
+  "platform": "macOS-14.8.8-x86_64-i386-64bit-Mach-O",
+  "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)\nTarget: x86_64-apple-darwin23.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "flags": [
+    "-std=c17",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-Wconversion",
+    "-Wshadow",
+    "-O0",
+    "-g"
+  ],
+  "linux_executed": false,
+  "code_sha256": "4d25bfce683bf175edbf6917d136c326e4c02e5c541fbde73f7305f389ae6636",
+  "records": [
+    {
+      "mode": "exit",
+      "compiler_stderr": "",
+      "stdout": "hello\ncleanup\n",
+      "stderr": "",
+      "exit_status": 0,
+      "passed": true
+    },
+    {
+      "mode": "_exit",
+      "compiler_stderr": "",
+      "stdout": "",
+      "stderr": "",
+      "exit_status": 0,
+      "passed": true
+    }
+  ],
+  "automatic_flush_failure": {
+    "setup": "stdout is a read-only /dev/null descriptor",
+    "exit_status": 0,
+    "stderr": "",
+    "interpretation": "exit(0) does not report an internal flushing error to its caller"
+  }
+}

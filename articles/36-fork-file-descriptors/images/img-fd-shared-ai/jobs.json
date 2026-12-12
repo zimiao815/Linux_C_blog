@@ -1,0 +1,40 @@
+{
+  "jobs": [
+    {
+      "id": "20261107-134552-57b74d",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-fd-shared-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“继承 fd：共享读取位置”。左侧上下两个独立框“父进程”“子进程”，各有“files_struct → fdt → fdtable.fd[3]”。两个fd[3]的箭头汇合指向中间唯一的框“struct file / f_pos = 2 / f_inode”，其中f_inode箭头指向右侧唯一的“inode / 文件 ABCDEF”…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/img-fd-shared-ai.png",
+      "started_at": "2026-11-07T13:45:52Z",
+      "finished_at": "2026-11-07T13:46:23Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-134729-98158f",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-fd-shared-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“继承 fd：共享读取位置”。左侧上下两个独立框“父进程”“子进程”，各有“files_struct → fdt → fdtable.fd[3]”。两个fd[3]的箭头汇合指向中间唯一的框“struct file / f_pos = 2 / f_inode”，其中f_inode箭头指向右侧唯一的“inode / 文件 ABCDEF”…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/img-fd-shared-ai.png",
+      "started_at": "2026-11-07T13:47:29Z",
+      "finished_at": "2026-11-07T13:48:00Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-134830-c0a7b8",
+      "status": "done",
+      "op": "generate",
+      "name": "img-fd-shared-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“继承 fd：共享偏移”。父进程与子进程各一个独立框，框内均写“files_struct.fdt → fdtable.fd[3]”；两个框的箭头汇合到唯一的“struct file”框，框内“f_pos = 2”“f_inode”，f_inode指向右侧唯一inode框。底部“子进程已读 AB，尚未 close；父进程还未读”。",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/img-fd-shared-ai.png",
+      "started_at": "2026-11-07T13:48:30Z",
+      "finished_at": "2026-11-07T13:48:54Z",
+      "error": null
+    }
+  ]
+}

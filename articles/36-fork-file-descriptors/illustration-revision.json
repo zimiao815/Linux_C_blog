@@ -1,0 +1,37 @@
+{
+  "revised_at": "2026-11-07T13:51:01.474448+00:00",
+  "ai_images": [
+    {
+      "name": "img-fd-shared-ai",
+      "job_id": "20261107-134830-c0a7b8",
+      "file": "img-fd-shared-ai.png",
+      "method": "gpt-image-2 API generation; no programmatic drawing or text overlay",
+      "sha256": "ecc77aa1ba9136b2ec28207684900c37e54a9a7f46d63c1e6d28604f52e14fe0"
+    },
+    {
+      "name": "img-fd-reopen-ai",
+      "job_id": "20261107-134729-6441a2",
+      "file": "img-fd-reopen-ai.png",
+      "method": "gpt-image-2 API generation; no programmatic drawing or text overlay",
+      "sha256": "ab654287baf269e2291c9017d9f13641b5a747cbf51d91d6b05edbf19d52aac8"
+    }
+  ],
+  "active_image_count": 3,
+  "before_characters": 5470,
+  "after_characters": 4640,
+  "before_chinese_characters": 2316,
+  "after_chinese_characters": 1604,
+  "source_files_unchanged": true,
+  "runtime_tests_rerun": false,
+  "image_visual_review": {
+    "width_px": 677,
+    "text_arrows_states_watermark_checked": true
+  },
+  "removed_sections": [
+    "第四章 · 面试提炼（与前文重复，导读转指机制和工程章节）"
+  ],
+  "backup_directory": "revision-backup-20261107",
+  "remote_update": "updated_existing_draft_and_verified",
+  "draft_id": "SJX3d8llAncCa7oc9Z2IAajJSIvXx-S5v8KU32_pzYWzMtoYHL6Q-W5OmMsL5KA0",
+  "verified_at": "2026-11-07T13:51:41.686648+00:00"
+}

@@ -1,0 +1,358 @@
+{
+  "passed": true,
+  "environment": {
+    "system": "macOS-14.8.8-x86_64-i386-64bit-Mach-O",
+    "mac_ver": "14.8.8",
+    "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)\nTarget: x86_64-apple-darwin23.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+    "linux_executed": false
+  },
+  "scope": "20 normal runs at O0/O2; 4 injected failures; 2 stdout failures; heap ASan/UBSan",
+  "not_observed": [
+    "Linux execution",
+    "physical page numbers",
+    "actual COW fault timing"
+  ],
+  "records": [
+    {
+      "command": [
+        "cc",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "Apple clang version 16.0.0 (clang-1600.0.26.6)\nTarget: x86_64-apple-darwin23.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "cc",
+        "-std=c17",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-O0",
+        "-g",
+        "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/private_variable.c",
+        "-o",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/private_variable-O0"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/private_variable-O0"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x7ff7bdaf7e78 value=10\nchild: address=0x7ff7bdaf7e78 value=99\nparent after wait: address=0x7ff7bdaf7e78 value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/private_variable-O0"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x7ff7b8278e78 value=10\nchild: address=0x7ff7b8278e78 value=99\nparent after wait: address=0x7ff7b8278e78 value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/private_variable-O0"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x7ff7bbd2ee78 value=10\nchild: address=0x7ff7bbd2ee78 value=99\nparent after wait: address=0x7ff7bbd2ee78 value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/private_variable-O0"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x7ff7b1e31e78 value=10\nchild: address=0x7ff7b1e31e78 value=99\nparent after wait: address=0x7ff7b1e31e78 value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/private_variable-O0"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x7ff7b4fa3e78 value=10\nchild: address=0x7ff7b4fa3e78 value=99\nparent after wait: address=0x7ff7b4fa3e78 value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "cc",
+        "-std=c17",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-O2",
+        "-g",
+        "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/private_variable.c",
+        "-o",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/private_variable-O2"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/private_variable-O2"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x7ff7b7c80e6c value=10\nchild: address=0x7ff7b7c80e6c value=99\nparent after wait: address=0x7ff7b7c80e6c value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/private_variable-O2"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x7ff7b99f4e6c value=10\nchild: address=0x7ff7b99f4e6c value=99\nparent after wait: address=0x7ff7b99f4e6c value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/private_variable-O2"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x7ff7b4436e6c value=10\nchild: address=0x7ff7b4436e6c value=99\nparent after wait: address=0x7ff7b4436e6c value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/private_variable-O2"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x7ff7b859be6c value=10\nchild: address=0x7ff7b859be6c value=99\nparent after wait: address=0x7ff7b859be6c value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/private_variable-O2"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x7ff7b3c2ee6c value=10\nchild: address=0x7ff7b3c2ee6c value=99\nparent after wait: address=0x7ff7b3c2ee6c value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "cc",
+        "-std=c17",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-O0",
+        "-g",
+        "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/heap_ownership.c",
+        "-o",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/heap_ownership-O0"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/heap_ownership-O0"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x600001868010 value=10\nchild: address=0x600001868010 value=99\nparent after child free: address=0x600001868010 value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/heap_ownership-O0"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x60000295c050 value=10\nchild: address=0x60000295c050 value=99\nparent after child free: address=0x60000295c050 value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/heap_ownership-O0"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x600003274050 value=10\nchild: address=0x600003274050 value=99\nparent after child free: address=0x600003274050 value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/heap_ownership-O0"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x600000534050 value=10\nchild: address=0x600000534050 value=99\nparent after child free: address=0x600000534050 value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/heap_ownership-O0"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x6000014b4050 value=10\nchild: address=0x6000014b4050 value=99\nparent after child free: address=0x6000014b4050 value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "cc",
+        "-std=c17",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-O2",
+        "-g",
+        "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/heap_ownership.c",
+        "-o",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/heap_ownership-O2"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/heap_ownership-O2"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x600000f18010 value=10\nchild: address=0x600000f18010 value=99\nparent after child free: address=0x600000f18010 value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/heap_ownership-O2"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x600001bb4050 value=10\nchild: address=0x600001bb4050 value=99\nparent after child free: address=0x600001bb4050 value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/heap_ownership-O2"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x600001194050 value=10\nchild: address=0x600001194050 value=99\nparent after child free: address=0x600001194050 value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/heap_ownership-O2"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x60000272c050 value=10\nchild: address=0x60000272c050 value=99\nparent after child free: address=0x60000272c050 value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/heap_ownership-O2"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x600003614050 value=10\nchild: address=0x600003614050 value=99\nparent after child free: address=0x600003614050 value=10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "cc",
+        "-std=c17",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-O0",
+        "-g",
+        "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/fault_injection.c",
+        "-o",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/fault-test"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/fault-test"
+      ],
+      "exit": 0,
+      "stdout": "injected fault: handling verified\n",
+      "stderr": "malloc: Cannot allocate memory\n",
+      "injected_fault": "malloc_enomem"
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/fault-test"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x600001248050 value=10\ninjected fault: handling verified\n",
+      "stderr": "fork: Resource temporarily unavailable\n",
+      "injected_fault": "fork_eagain"
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/fault-test"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x60000116c050 value=10\nchild: address=0x60000116c050 value=99\nparent after child free: address=0x60000116c050 value=10\ninjected fault: handling verified\n",
+      "stderr": "",
+      "injected_fault": "wait_eintr"
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/fault-test"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": "waitpid: No child processes\n",
+      "injected_fault": "wait_echild"
+    },
+    {
+      "case": "private_variable stdout-read-only",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "printf: Bad file descriptor\n"
+    },
+    {
+      "case": "heap_ownership stdout-read-only",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "printf: Bad file descriptor\n"
+    },
+    {
+      "command": [
+        "cc",
+        "-std=c17",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-O1",
+        "-g",
+        "-fsanitize=address,undefined",
+        "-fno-omit-frame-pointer",
+        "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/heap_ownership.c",
+        "-o",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/heap-sanitized"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/cow-article35-3pg0o6b9/heap-sanitized"
+      ],
+      "exit": 0,
+      "stdout": "before: address=0x6020000000d0 value=10\nchild: address=0x6020000000d0 value=99\nparent after child free: address=0x6020000000d0 value=10\n",
+      "stderr": ""
+    }
+  ]
+}

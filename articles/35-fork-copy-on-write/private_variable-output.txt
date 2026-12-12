@@ -1,0 +1,3 @@
+before: address=0x7ff7bdaf7e78 value=10
+child: address=0x7ff7bdaf7e78 value=99
+parent after wait: address=0x7ff7bdaf7e78 value=10

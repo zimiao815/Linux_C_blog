@@ -1,0 +1,357 @@
+{
+  "passed": true,
+  "verified_at": "2026-11-07T14:20:34.016333+00:00",
+  "platform": "macOS-14.8.8-x86_64-i386-64bit-Mach-O",
+  "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)\nTarget: x86_64-apple-darwin23.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "flags": [
+    "-std=c17",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-Wconversion",
+    "-Wshadow",
+    "-O0",
+    "-g"
+  ],
+  "linux_executed": false,
+  "records": [
+    {
+      "name": "compile exit_paths",
+      "args": [
+        "cc",
+        "-std=c17",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-O0",
+        "-g",
+        "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/exit_paths.c",
+        "-o",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exit_paths"
+      ],
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "name": "compile exec_child",
+      "args": [
+        "cc",
+        "-std=c17",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-O0",
+        "-g",
+        "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/exec_child.c",
+        "-o",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exec_child"
+      ],
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "name": "mode exit",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exit_paths",
+        "exit"
+      ],
+      "exit_status": 0,
+      "stdout": "child output\n",
+      "stderr": "atexit callback\n",
+      "passed": true
+    },
+    {
+      "name": "mode _exit",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exit_paths",
+        "_exit"
+      ],
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "name": "mode return",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exit_paths",
+        "return"
+      ],
+      "exit_status": 0,
+      "stdout": "child output\n",
+      "stderr": "atexit callback\n",
+      "passed": true
+    },
+    {
+      "name": "mode flush",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exit_paths",
+        "flush"
+      ],
+      "exit_status": 0,
+      "stdout": "child output\n",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "name": "exec success",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exec_child",
+        "/usr/bin/true"
+      ],
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": "parent cleanup\n",
+      "passed": true
+    },
+    {
+      "name": "exec failure",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exec_child",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/does-not-exist"
+      ],
+      "exit_status": 127,
+      "stdout": "",
+      "stderr": "execve failed\nparent cleanup\n",
+      "passed": true
+    },
+    {
+      "name": "child nonzero",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exec_child",
+        "/bin/sh",
+        "-c",
+        "exit 7"
+      ],
+      "exit_status": 7,
+      "stdout": "",
+      "stderr": "parent cleanup\n",
+      "passed": true
+    },
+    {
+      "name": "child signal",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exec_child",
+        "/bin/sh",
+        "-c",
+        "kill -TERM $$"
+      ],
+      "exit_status": 1,
+      "stdout": "",
+      "stderr": "child did not exit normally\nparent cleanup\n",
+      "passed": true
+    },
+    {
+      "name": "invalid mode",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exit_paths",
+        "bad"
+      ],
+      "exit_status": 1,
+      "stdout": "",
+      "stderr": "usage: exit_paths exit|_exit|flush|return\n",
+      "passed": true
+    },
+    {
+      "name": "missing args",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exec_child"
+      ],
+      "exit_status": 1,
+      "stdout": "",
+      "stderr": "usage: exec_child /path/to/program [args...]\n",
+      "passed": true
+    },
+    {
+      "name": "flush to read-only fd",
+      "exit_status": 1,
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "name": "compile test replacement",
+      "args": [
+        "cc",
+        "-std=c17",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-O0",
+        "-g",
+        "-c",
+        "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/fault_injection.c",
+        "-o",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/fault.o"
+      ],
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "name": "compile injected exit_paths",
+      "args": [
+        "cc",
+        "-std=c17",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-O0",
+        "-g",
+        "-Dfork=test_fork",
+        "-Dwaitpid=test_waitpid",
+        "-Dwrite=test_write",
+        "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/exit_paths.c",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/fault.o",
+        "-o",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exit_paths-test"
+      ],
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "name": "compile injected exec_child",
+      "args": [
+        "cc",
+        "-std=c17",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-O0",
+        "-g",
+        "-Dfork=test_fork",
+        "-Dwaitpid=test_waitpid",
+        "-Dwrite=test_write",
+        "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/exec_child.c",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/fault.o",
+        "-o",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exec_child-test"
+      ],
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "name": "fork failure",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exec_child-test",
+        "/usr/bin/true"
+      ],
+      "exit_status": 1,
+      "stdout": "",
+      "stderr": "fork: Resource temporarily unavailable\nparent cleanup\n",
+      "passed": true
+    },
+    {
+      "name": "wait EINTR",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exec_child-test",
+        "/usr/bin/true"
+      ],
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": "parent cleanup\n",
+      "passed": true
+    },
+    {
+      "name": "write short",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exec_child-test",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/does-not-exist"
+      ],
+      "exit_status": 127,
+      "stdout": "",
+      "stderr": "execve failed\nparent cleanup\n",
+      "passed": true
+    },
+    {
+      "name": "write eintr",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exec_child-test",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/does-not-exist"
+      ],
+      "exit_status": 127,
+      "stdout": "",
+      "stderr": "execve failed\nparent cleanup\n",
+      "passed": true
+    },
+    {
+      "name": "callback write error",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/exit_paths-test",
+        "exit"
+      ],
+      "exit_status": 1,
+      "stdout": "",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "name": "compile O2",
+      "args": [
+        "cc",
+        "-std=c17",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-O0",
+        "-g",
+        "-O2",
+        "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/exit_paths.c",
+        "-o",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/paths-o2"
+      ],
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "name": "O2 exit",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/paths-o2",
+        "exit"
+      ],
+      "exit_status": 0,
+      "stdout": "child output\n",
+      "stderr": "atexit callback\n",
+      "passed": true
+    },
+    {
+      "name": "O2 _exit",
+      "args": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/article37-icjypsxj/paths-o2",
+        "_exit"
+      ],
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": "",
+      "passed": true
+    }
+  ],
+  "sha256": {
+    "fault_injection.c": "4f2c0d2448951fb899ab5a9004b37e28cababce804b620e74fb8c2bd1eb38291",
+    "exec_child.c": "0449f8845e1d7f07777b564a37197828ebb9bf7bb3261b7e9b1cae514dbedd72",
+    "exit_paths.c": "c559260d08b605369be3d1fa9eb54c6daf274ae811b3ef5cd75bb49a708b5ae9",
+    "exit_common.h": "bfd1f31c1f8be5d71e6808ee5e1a2c389fa7bc14a2d636c94ceba4c8d41f06d4"
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "passed": true,
+  "environment": {
+    "system": "macOS-14.8.8-x86_64-i386-64bit-Mach-O",
+    "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)\nTarget: x86_64-apple-darwin23.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+    "linux_executed": false,
+    "flags": [
+      "-std=c17",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Wconversion",
+      "-Wshadow",
+      "-O0",
+      "-g"
+    ]
+  },
+  "scope": "3 access modes; EOF/one-byte inputs; EINTR, short read, EAGAIN, EIO; missing file; stdout failure",
+  "records": [
+    {
+      "command": [
+        "cc",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "Apple clang version 16.0.0 (clang-1600.0.26.6)\nTarget: x86_64-apple-darwin23.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "cc",
+        "-std=c17",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-O0",
+        "-g",
+        "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/fork_fd.c",
+        "-o",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/fork_fd"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "cc",
+        "-std=c17",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-Wconversion",
+        "-Wshadow",
+        "-O0",
+        "-g",
+        "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/fault_injection.c",
+        "-o",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/fault_injection"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/fork_fd",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/sample.txt"
+      ],
+      "exit": 0,
+      "stdout": "parent before fork: fd=3 offset=0\nchild: fd=3 n=2 data=\"AB\" offset=2\nchild: close succeeded\nparent after wait: fd=3 offset=2\nparent: fd=3 n=2 data=\"CD\" offset=4\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/fork_fd",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/sample.txt",
+        "--pread"
+      ],
+      "exit": 0,
+      "stdout": "parent before fork: fd=3 offset=0\nchild: fd=3 n=2 data=\"AB\" offset=0\nchild: close succeeded\nparent after wait: fd=3 offset=0\nparent: fd=3 n=2 data=\"AB\" offset=2\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/fork_fd",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/sample.txt",
+        "--reopen"
+      ],
+      "exit": 0,
+      "stdout": "parent before fork: fd=3 offset=0\nchild: fd=3 n=2 data=\"AB\" offset=2\nchild: close succeeded\nparent after wait: fd=3 offset=0\nparent: fd=3 n=2 data=\"AB\" offset=2\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/fork_fd",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/sample.txt"
+      ],
+      "exit": 0,
+      "stdout": "parent before fork: fd=3 offset=0\nchild: fd=3 n=0 data=\"\" offset=0\nchild: close succeeded\nparent after wait: fd=3 offset=0\nparent: fd=3 n=0 data=\"\" offset=0\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/fork_fd",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/sample.txt",
+        "--pread"
+      ],
+      "exit": 0,
+      "stdout": "parent before fork: fd=3 offset=0\nchild: fd=3 n=0 data=\"\" offset=0\nchild: close succeeded\nparent after wait: fd=3 offset=0\nparent: fd=3 n=0 data=\"\" offset=0\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/fork_fd",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/sample.txt"
+      ],
+      "exit": 0,
+      "stdout": "parent before fork: fd=3 offset=0\nchild: fd=3 n=1 data=\"A\" offset=1\nchild: close succeeded\nparent after wait: fd=3 offset=1\nparent: fd=3 n=0 data=\"\" offset=1\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/fork_fd",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/sample.txt",
+        "--pread"
+      ],
+      "exit": 0,
+      "stdout": "parent before fork: fd=3 offset=0\nchild: fd=3 n=1 data=\"A\" offset=0\nchild: close succeeded\nparent after wait: fd=3 offset=0\nparent: fd=3 n=1 data=\"A\" offset=1\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/fault_injection",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/sample.txt"
+      ],
+      "exit": 0,
+      "stdout": "parent before fork: fd=3 offset=0\nchild: fd=3 n=2 data=\"AB\" offset=2\nchild: close succeeded\nparent after wait: fd=3 offset=2\nparent: fd=3 n=2 data=\"CD\" offset=4\n",
+      "stderr": "",
+      "injected_fault": "read_eintr"
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/fault_injection",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/sample.txt",
+        "--pread"
+      ],
+      "exit": 0,
+      "stdout": "parent before fork: fd=3 offset=0\nchild: fd=3 n=2 data=\"AB\" offset=0\nchild: close succeeded\nparent after wait: fd=3 offset=0\nparent: fd=3 n=2 data=\"AB\" offset=2\n",
+      "stderr": "",
+      "injected_fault": "pread_eintr"
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/fault_injection",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/sample.txt"
+      ],
+      "exit": 0,
+      "stdout": "parent before fork: fd=3 offset=0\nchild: fd=3 n=2 data=\"AB\" offset=2\nchild: close succeeded\nparent after wait: fd=3 offset=2\nparent: fd=3 n=2 data=\"CD\" offset=4\n",
+      "stderr": "",
+      "injected_fault": "wait_eintr"
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/fault_injection",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/sample.txt"
+      ],
+      "exit": 0,
+      "stdout": "parent before fork: fd=3 offset=0\nchild: fd=3 n=1 data=\"A\" offset=1\nchild: close succeeded\nparent after wait: fd=3 offset=1\nparent: fd=3 n=1 data=\"B\" offset=2\n",
+      "stderr": "",
+      "injected_fault": "short_read"
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/fault_injection",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/sample.txt"
+      ],
+      "exit": 1,
+      "stdout": "parent before fork: fd=3 offset=0\n",
+      "stderr": "fork: Resource temporarily unavailable\n",
+      "injected_fault": "fork_eagain"
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/fault_injection",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/sample.txt"
+      ],
+      "exit": 1,
+      "stdout": "parent before fork: fd=3 offset=0\nchild: close succeeded\n",
+      "stderr": "read: Input/output error\nchild did not exit successfully\n",
+      "injected_fault": "read_eio"
+    },
+    {
+      "command": [
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/fork_fd",
+        "/var/folders/n7/l1s9y9rd2851jcttr5rf3k080000gn/T/fork-fd-article36-j7oflir5/missing.txt"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "open: No such file or directory\n"
+    },
+    {
+      "case": "stdout-read-only",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "printf: Bad file descriptor\n"
+    }
+  ]
+}

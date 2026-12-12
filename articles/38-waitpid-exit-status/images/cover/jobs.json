@@ -1,0 +1,16 @@
+{
+  "jobs": [
+    {
+      "id": "20261111-032028-512c68",
+      "status": "failed",
+      "op": "generate",
+      "name": "cover-38-waitpid",
+      "prompt_preview": "中文技术公众号封面，900×383，宽幅，深藏蓝底，主体居中。左侧一个父进程方块面朝右，手里一张“状态单”；右侧两个并列的子进程方块，一个标着“退出码”的小旗，一个标着“信号”的闪电，状态单从子进程流向父进程，表示父进程等待并读取子进程的结束状态。扁平精致技术插画，蓝橙配色，无电路装饰。画面只含两处文字：左下“进程基础 · 第 5 期”，右下“公众号·理解力笔记”。不要标题或其他文字。",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/38-waitpid-exit-status/cover-38-waitpid.png",
+      "started_at": "2026-11-11T03:20:28Z",
+      "finished_at": "2026-11-11T03:20:30Z",
+      "error": "API request failed"
+    }
+  ]
+}

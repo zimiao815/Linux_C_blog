@@ -1,0 +1,5 @@
+parent before fork: fd=3 offset=0
+child: fd=3 n=2 data="AB" offset=2
+child: close succeeded
+parent after wait: fd=3 offset=2
+parent: fd=3 n=2 data="CD" offset=4

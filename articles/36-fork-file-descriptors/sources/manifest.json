@@ -1,0 +1,51 @@
+[
+  {
+    "file": "sources/fork-posix.txt",
+    "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/fork.html",
+    "retrieved_at": "2026-11-07T06:56:59.560163+00:00",
+    "method": "read skill local extractor",
+    "sha256": "725b45a5d880f678a2dbac741ad9f21e267667301aa5514f43eaf3632a481c3c"
+  },
+  {
+    "file": "sources/open-linux.txt",
+    "url": "https://man7.org/linux/man-pages/man2/open.2.html",
+    "retrieved_at": "2026-11-07T06:56:59.560586+00:00",
+    "method": "read skill local extractor",
+    "sha256": "6444b24fa6b2c14efc172f1dc1e07590e8ffc434bae1b46dee43005303994b38"
+  },
+  {
+    "file": "sources/pread-linux.txt",
+    "url": "https://man7.org/linux/man-pages/man2/pread.2.html",
+    "retrieved_at": "2026-11-07T06:56:59.560874+00:00",
+    "method": "read skill local extractor",
+    "sha256": "950fc85bfbda29705a2d3e04893561e327dcd06c7e73db93db45578eb55c0b5b"
+  },
+  {
+    "file": "sources/fdtable-kernel.txt",
+    "url": "https://docs.kernel.org/filesystems/files.html",
+    "retrieved_at": "2026-11-07T06:56:59.561033+00:00",
+    "method": "read skill local extractor",
+    "sha256": "f8e8df746a386d8b22b80b236e73d0ecc99a9776b458c598f8f04f78e297f896"
+  },
+  {
+    "file": "sources/close-linux.txt",
+    "url": "https://man7.org/linux/man-pages/man2/close.2.html",
+    "retrieved_at": "2026-11-07T06:56:59.561208+00:00",
+    "method": "read skill local extractor",
+    "sha256": "ba3a4bdf72ab7f919a862d9afb10a5966d29a270053a300d4c3e196ac011b367"
+  },
+  {
+    "file": "sources/fs.h-v6.12",
+    "url": "https://raw.githubusercontent.com/torvalds/linux/v6.12/include/linux/fs.h",
+    "retrieved_at": "2026-11-07T06:56:59.561377+00:00",
+    "method": "raw download",
+    "sha256": "ae3453df09a8817660470524eaf868c5ed4ba67efbac84bd37755674e6c7e3bf"
+  },
+  {
+    "file": "sources/fdtable.h-v6.12",
+    "url": "https://raw.githubusercontent.com/torvalds/linux/v6.12/include/linux/fdtable.h",
+    "retrieved_at": "2026-11-07T06:56:59.561739+00:00",
+    "method": "raw download",
+    "sha256": "ab0233740bd825ed7705e378278f60a3a184a7ded81fea060ac4a2fbfe2abfdb"
+  }
+]

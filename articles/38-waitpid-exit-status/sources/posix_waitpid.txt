@@ -1,0 +1,12 @@
+来源：https://pubs.opengroup.org/onlinepubs/9799919799/functions/wait.html （POSIX.1-2024 / Issue 8），抓取于 2026-11-11。
+
+[DESCRIPTION] the wait() and waitpid() functions consume the status information they obtain.
+[DESCRIPTION] If pid is greater than 0, it specifies the process ID of a single child process for which status is requested.
+[DESCRIPTION] The value stored at the location pointed to by stat_loc shall be 0 if and only if the status returned is from a terminated child process that terminated by one of: returned 0 from main(); called _exit() or exit() with status 0; terminated because the last thread terminated.
+[DESCRIPTION] WEXITSTATUS: evaluate to the low-order 8 bits of the status argument that the child process passed to _exit() or exit(), or the value the child process returned from main().
+[DESCRIPTION] WIFSIGNALED: non-zero if status was returned for a child that terminated due to the receipt of a signal that was not caught.
+[DESCRIPTION] ... that did not specify the WUNTRACED or WCONTINUED flags, or by a call to wait(), exactly one of the macros WIFEXITED and WIFSIGNALED shall evaluate to a non-zero value.
+[RETURN VALUE] If wait() or waitpid() returns due to the delivery of a signal to the calling process, -1 shall be returned and errno set to [EINTR].
+[ERRORS] ECHILD: The process specified by pid does not exist or is not a child of the calling process.
+[RATIONALE] The status values are retrieved by macros, rather than given as specific bit encodings ... This volume of POSIX.1-2024 does require that a status value of zero corresponds to a process calling _exit(0).
+[RATIONALE] The behavior is undefined unless that value is one stored by a successful call to wait() or waitpid() in the location pointed to by the stat_loc argument.

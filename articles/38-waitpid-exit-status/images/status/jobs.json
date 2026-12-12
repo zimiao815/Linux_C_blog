@@ -1,0 +1,16 @@
+{
+  "jobs": [
+    {
+      "id": "20261111-044227-8b56f7",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-waitpid-status-ai",
+      "prompt_preview": "中文极简技术流程图，白底蓝橙配色，4:3，大字，留白充足，移动端可读。标题“拿到 status 后怎么读”。从上到下一条主线：框“waitpid(pid, &status, 0) 返回 pid”→ 菱形“WIFEXITED(status)?”，向右“是”箭头指向框“WEXITSTATUS(status)：退出码，0～255”；向下“否”箭头指向菱形“WIFSIGNALED(status)?”，向右“是”箭头指向框“WTERMSIG(status)：信号编号”。右侧单独一个虚…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/38-waitpid-exit-status/img-waitpid-status-ai.png",
+      "started_at": "2026-11-11T04:42:27Z",
+      "finished_at": "2026-11-11T04:42:28Z",
+      "error": "API request failed"
+    }
+  ]
+}

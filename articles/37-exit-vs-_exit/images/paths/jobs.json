@@ -1,0 +1,40 @@
+{
+  "jobs": [
+    {
+      "id": "20261107-141357-c58e5c",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-exit-paths-ai",
+      "prompt_preview": "中文技术教学框图，白底蓝橙色，横向4:3，大字简洁。标题“exit 与 _exit 的退出路径”。上半区标“用户态”：左列 exit → atexit 回调 → 刷新并关闭 stdio → _exit；右列 _exit 直接向下，旁注“不调用回调，不刷新 stdio”。两列汇入下半区“内核态：终止进程”，其下“释放地址空间、关闭 fd、保留待回收状态”。底部小字“示意省略其他清理；回调正常返回”。右下水印“公众号·理解力笔记”。箭头不能从右列指向回调或stdio。",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/img-exit-paths-ai.png",
+      "started_at": "2026-11-07T14:13:57Z",
+      "finished_at": "2026-11-07T14:14:28Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-141557-9dead5",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-exit-paths-ai",
+      "prompt_preview": "中文技术教学框图，白底蓝橙色，横向4:3，大字简洁。标题“exit 与 _exit 的退出路径”。上半区标“用户态”：左列 exit → atexit 回调 → 刷新并关闭 stdio → _exit；右列 _exit 直接向下，旁注“不调用回调，不刷新 stdio”。两列汇入下半区“内核态：终止进程”，其下“释放地址空间、关闭 fd、保留待回收状态”。底部小字“示意省略其他清理；回调正常返回”。右下水印“公众号·理解力笔记”。箭头不能从右列指向回调或stdio。",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/img-exit-paths-ai.png",
+      "started_at": "2026-11-07T14:15:57Z",
+      "finished_at": "2026-11-07T14:16:28Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-141912-8cce7b",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-exit-paths-ai",
+      "prompt_preview": "白底蓝橙技术框图，中文大字，横4:3。标题“退出路径对比”。上区标“用户态”：左列 exit → atexit 回调 → stdio 刷新 → _exit；右列 _exit，注明“不调用回调、不刷新”。两列向下汇合到下区“内核态：终止进程”，其下“释放地址空间、关闭 fd”。右下角水印“公众号·理解力笔记”。各列箭头独立，不交叉。",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/img-exit-paths-ai.png",
+      "started_at": "2026-11-07T14:19:12Z",
+      "finished_at": "2026-11-07T14:19:43Z",
+      "error": "API request failed"
+    }
+  ]
+}

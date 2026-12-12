@@ -1,0 +1,14 @@
+{
+  "article": "system 与命令执行",
+  "environment": "macOS 14 (Apple clang 16)",
+  "note": "正文代码与输出均来自本机实际编译运行；未在 Linux 主机实测，代码为标准 POSIX，可直接复验。",
+  "checks": {
+    "compiles_without_warnings": true,
+    "echo_hello_exit_0": true,
+    "exit_7_decoded": true,
+    "signal_termination": true,
+    "nonexistent_127": true,
+    "system_null_nonzero": true
+  },
+  "real_output": "hello\n[echo hello]\n  raw return = 0\n  => exited normally, exit code = 0\n[exit 7]\n  raw return = 1792\n  => exited normally, exit code = 7\n[kill -TERM self]\n  raw return = 15\n  => killed by signal 15\nsh: nonexistent_cmd_xyz_123: command not found\n[nonexistent cmd]\n  raw return = 32512\n  => exited normally, exit code = 127\n     (127: shell not run OR command itself exited 127, ambiguous)\n[system(NULL)] returns 1 (shell available? yes)"
+}

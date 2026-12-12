@@ -1,0 +1,42 @@
+{
+  "jobs": [
+    {
+      "id": "20261107-060755-b71227",
+      "status": "done",
+      "op": "generate",
+      "name": "cover-35-cow",
+      "prompt_preview": "中文 Linux C 技术公众号封面，最终 PNG，900×383，宽高比约2.35:1。深藏蓝纸感背景，主体居中：左右两张独立的进程窗口卡片，每张卡片内部有同样位置的方格；左侧蓝色卡片的方格保持蓝色，右侧橙色卡片的方格被铅笔修改为橙色。用清晰简洁的技术编辑插画表达“相同布局，各自修改”，不要画连通两张卡片的写入箭头。细腻、克制、高对比，手机可读。只允许两处文字，直接由 AI 生成：左下「进程基础 · 第 2 期」，右下水印「公众号·理解力笔记」。不要标题、代码、其他文字、…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/cover-35-cow.png",
+      "started_at": "2026-11-07T06:07:55Z",
+      "finished_at": "2026-11-07T06:08:14Z",
+      "error": null
+    },
+    {
+      "id": "20261107-060755-f70c8a",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-cow-pages",
+      "prompt_preview": "生成中文技术教学图，米白底，深蓝字，蓝色代表父进程，橙色代表子进程。横向1600×1100，标签大且清晰，二维矩形与箭头，手机正文可读。标题「写时复制：虚拟地址不变，页表映射分开」。上下两幅独立场景，所有箭头准确，禁止把页面看成一个整数大小。 上半幅标题「写入前：这个私有页仍被共享」。左上蓝框「父进程」「虚拟地址 0x1000」向右到蓝框「自己的页表 PTE」「只读」再向右指向右侧唯一灰色大框「物理页 A」「变量值 10」。左下橙框「子进程」「虚拟地址 0x1000」向右到…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/img-cow-pages.png",
+      "started_at": "2026-11-07T06:07:55Z",
+      "finished_at": "2026-11-07T06:08:27Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-060950-3c918c",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-cow-pages",
+      "prompt_preview": "生成中文技术教学图，米白底，深蓝字，蓝色代表父进程，橙色代表子进程。横向1600×1100，标签大且清晰，二维矩形与箭头，手机正文可读。标题「写时复制：虚拟地址不变，页表映射分开」。上下两幅独立场景，所有箭头准确，禁止把页面看成一个整数大小。 上半幅标题「写入前：这个私有页仍被共享」。左上蓝框「父进程」「虚拟地址 0x1000」向右到蓝框「自己的页表 PTE」「只读」再向右指向右侧唯一灰色大框「物理页 A」「变量值 10」。左下橙框「子进程」「虚拟地址 0x1000」向右到…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/img-cow-pages.png",
+      "started_at": "2026-11-07T06:09:50Z",
+      "finished_at": "2026-11-07T06:10:21Z",
+      "error": "API request failed"
+    }
+  ],
+  "cover_method": "gpt-image-2; resized without text overlay",
+  "diagram_method": "Pillow fallback after two HTTP 504 responses"
+}

@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "checks": {
+    "reap_demo_compiles_without_warnings": true,
+    "sigign_demo_compiles_without_warnings": true,
+    "reap_exit_zero": true,
+    "reap_output_matches_article": true,
+    "sigign_no_zombie": true,
+    "sigign_waitpid_echild": true,
+    "article_code_matches_files": true
+  },
+  "environment": {
+    "platform": "macOS-14.8.8-x86_64-i386-64bit-Mach-O",
+    "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)",
+    "flags": "-std=c17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow -O0 -g"
+  },
+  "code_sha256": {
+    "reap_demo": "ad15207dad93e8bcd0d0bb2dfc569612a3a578e3ff29e34508d4400413046969",
+    "sigign_demo": "64469935ce08b708fc2194b4342fde59412884bbfe7f329ef92016b3ebfdb799"
+  },
+  "record": {
+    "reap_demo_compiler_stderr": "",
+    "sigign_demo_compiler_stderr": "",
+    "reap_stdout": "t=0s\nt=2s\n  reaped 53557: exit code 11\nt=4s\n  reaped 53558: exit code 12\nwork done, waiting for the rest\n  reaped 53559: exit code 13\n",
+    "sigign": {
+      "ps_during": "",
+      "stdout": "child 53566 exited\nwaitpid returned -1, errno=No child processes\n"
+    }
+  }
+}

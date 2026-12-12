@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "checks": {
+    "compilation_and_runs_passed": true,
+    "experimental_sources_unchanged": true,
+    "three_real_c_blocks": true,
+    "code_survives_html": true,
+    "four_comparison_rows_match": true,
+    "exec_failure_output_matches": true,
+    "environment_limit_present": true,
+    "four_h2_sections": true,
+    "images_exist": true,
+    "cover_size": true,
+    "inline_token_color": true,
+    "no_pygments_classes": true,
+    "no_style_blocks": true,
+    "single_guide": true,
+    "single_footer": true,
+    "no_placeholders": true
+  },
+  "sha256": {
+    "正文.md": "8bd3a58d1f32f1823a09463171ef293db761e1f6d81c1aee1d4cfded4a8137c0",
+    "wechat.html": "b55b3a18ae3ea799862d9b4480ab145cf9c2271f8e2e9282a38406e3b28c00da",
+    "exit_paths.c": "c559260d08b605369be3d1fa9eb54c6daf274ae811b3ef5cd75bb49a708b5ae9",
+    "exec_child.c": "0449f8845e1d7f07777b564a37197828ebb9bf7bb3261b7e9b1cae514dbedd72",
+    "exit_common.h": "bfd1f31c1f8be5d71e6808ee5e1a2c389fa7bc14a2d636c94ceba4c8d41f06d4",
+    "verification.json": "1e82ace8675a531b2ddc9e173c5c09a6c7c3412c64a423ab14b7c7691ce4509f",
+    "exit-output.json": "e6b64da8de262c9b1155801f07bde78842f49f942bf99c629492c47daabc83d8",
+    "_exit-output.json": "39b0cd3fef1b280f136b52d6f9ce59dad00067ce43af5c752f4b97758359ffbc",
+    "return-output.json": "e6b64da8de262c9b1155801f07bde78842f49f942bf99c629492c47daabc83d8",
+    "flush-output.json": "732f853c24d39800ea1d9234e3f2bf78abb02434fb5fdfdc1c1206aef98ae302",
+    "exec-failure-output.txt": "f63ff977d9e20d888b2526bf9078e372e0d672a3da3d41d7dadfa7ad0110e605",
+    "cover-37-exit.png": "e7d1e9194af39da5ea0c1d7abaa62579e15796b95c1bf7c329d17e5e2f36459e",
+    "img-exit-cleanup-ai.png": "6feeaf7561cf03d38f8196b4ad9bf94fc0dde5900f50441883d6d3f704e562cc",
+    "img-direct-exit-ai.png": "3e6122dbf9ba4140627a1ea5e9a4ea98945b3f80104c5e1fe7eb1b075353253b"
+  }
+}

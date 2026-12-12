@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "checks": {
+    "compiled_and_executed": true,
+    "one_complete_verified_example": true,
+    "code_survives_html": true,
+    "exit_output_matches": true,
+    "direct_exit_output_matches": true,
+    "no_old_c_files_in_active_directory": true,
+    "no_external_code_dependencies": true,
+    "continuous_narrative": true,
+    "no_template_guide": true,
+    "environment_limit_present": true,
+    "images_exist": true,
+    "ai_image_provenance": true,
+    "cover_size": true,
+    "inline_token_color": true,
+    "no_pygments_classes": true,
+    "no_style_blocks": true,
+    "single_footer": true,
+    "no_placeholders": true
+  },
+  "sha256": {
+    "正文.md": "97d33712a46909678c8af9df25f2cc3868a5a6f76fda4d2dff6dff8ea30b8ca3",
+    "wechat.html": "5009cc60c900b129ff47f50fd60e89f1a31430374889900ff55b1df98c58f123",
+    "verification.json": "0fd5f369f4ede1ed8fa2b4b7c28b51b1ec501bdbd9abca3c56fb16d1311108cb",
+    "image-jobs.json": "5cdba5b3573b85bad159d020530b5a22f03ff7e5b2748cfa4ef5937d624a50aa",
+    "cover-37-exit.png": "e7d1e9194af39da5ea0c1d7abaa62579e15796b95c1bf7c329d17e5e2f36459e",
+    "img-exit-cleanup-ai.png": "6feeaf7561cf03d38f8196b4ad9bf94fc0dde5900f50441883d6d3f704e562cc",
+    "img-direct-exit-ai.png": "3e6122dbf9ba4140627a1ea5e9a4ea98945b3f80104c5e1fe7eb1b075353253b"
+  }
+}

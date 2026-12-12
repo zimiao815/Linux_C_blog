@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "checks": {
+    "zombie_demo_compiles_without_warnings": true,
+    "zombie_state_Z_before_wait": true,
+    "zombie_survives_kill9": true,
+    "zombie_gone_after_wait": true,
+    "zombie_status_still_exit_7": true,
+    "article_code_matches_files": true
+  },
+  "environment": {
+    "platform": "macOS-14.8.8-x86_64-i386-64bit-Mach-O",
+    "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)",
+    "flags": "-std=c17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow -O0 -g"
+  },
+  "code_sha256": {
+    "zombie_demo": "553904b01b17e01be90ca687b3695151fe6d373177d550cfd208e8d066e4a2bc"
+  },
+  "record": {
+    "zombie_demo_compiler_stderr": "",
+    "zombie": {
+      "ps_before_wait": "53487 Z    <defunct>",
+      "ps_after_kill9": "53487 Z    <defunct>",
+      "ps_after_reap": "",
+      "stdout": "child 53487 exited, parent has not waited yet\nreaped child 53487, exit code 7\n"
+    }
+  }
+}

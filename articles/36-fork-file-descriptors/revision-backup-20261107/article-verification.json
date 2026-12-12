@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checks": {
+    "compilation_and_runs_passed": true,
+    "three_c_blocks_match_source": true,
+    "code_survives_html": true,
+    "actual_output_matches": true,
+    "comparison_table_matches_outputs": true,
+    "environment_limit_present": true,
+    "five_h2_sections": true,
+    "two_images_exist": true,
+    "cover_size": true,
+    "inline_token_color": true,
+    "no_pygments_classes": true,
+    "no_style_blocks": true,
+    "single_guide": true,
+    "single_footer": true,
+    "no_placeholders": true
+  },
+  "sha256": {
+    "正文.md": "c592d13890567e8efc36704f8968109e9dfa3e8af81d30408d083fe4b1fa773f",
+    "wechat.html": "c7cc24bd6d7551a0fcc0095f25a0474e35e6e91939bb56085c3ac82a2812e52e",
+    "fork_fd.c": "8820f4b79beb8b91d8db2a3f16d2661248508a74a842fb9ceaf7501c3d945b97",
+    "fd_example.h": "f89e98eebf3ebbd54a3d1da926bf1497132f87d36d967ee639b87caeeeb1e512",
+    "sample.txt": "e9c0f8b575cbfcb42ab3b78ecc87efa3b011d9a5d10b09fa4e96f240bf6a82f5",
+    "cover-36-fd.png": "edb7a125a701f8b07f3b78f32a810cd53b1e9656cfab388d3774290853cdc603",
+    "img-fork-fd.png": "453a3818a42fb73e15b67474b9252f82b4ee9d07779bde9fe298309ad4ed01a8"
+  }
+}

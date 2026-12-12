@@ -1,0 +1,16 @@
+{
+  "jobs": [
+    {
+      "id": "20261107-141356-50d319",
+      "status": "done",
+      "op": "generate",
+      "name": "cover-37-exit",
+      "prompt_preview": "中文技术公众号封面，900×383，宽幅2.35:1，深藏蓝底，主体居中。两个并列的退出通道：左边通道先经过清单勾选和文件送出图标，再到出口；右边通道直接到同样的出口。扁平精致技术插画，蓝橙配色。画面只含两处文字：左下“进程基础 · 第 4 期”，右下“公众号·理解力笔记”。不要标题或其他文字。",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/cover-37-exit.png",
+      "started_at": "2026-11-07T14:13:56Z",
+      "finished_at": "2026-11-07T14:14:19Z",
+      "error": null
+    }
+  ]
+}

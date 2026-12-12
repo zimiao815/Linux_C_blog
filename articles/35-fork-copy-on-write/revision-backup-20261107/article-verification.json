@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "checks": {
+    "compilation_and_runs_passed": true,
+    "five_c_blocks_match_source": true,
+    "code_survives_html": true,
+    "actual_output_matches": true,
+    "environment_limit_present": true,
+    "five_h2_sections": true,
+    "two_images_exist": true,
+    "cover_size": true,
+    "inline_token_color": true,
+    "no_pygments_classes": true,
+    "no_style_blocks": true,
+    "single_guide": true,
+    "single_footer": true,
+    "no_placeholders": true
+  },
+  "sha256": {
+    "正文.md": "176c6f841ab2527d811ed4471196dcb8db74e7774b63c256b67184615749e2ca",
+    "wechat.html": "11e70feda87c381c893e3b91b07319d1e19ed867637315f5742a6145a5fda50d",
+    "private_variable.c": "6b25db00a0c38b752549c5d8ed81c8c4df7e40a458d56a83bc4e997b5c9faa73",
+    "heap_ownership.c": "7457d6b9c53a46441629d7b2b49e6d3ffbad62d6578d9007dbca47f6724354e5",
+    "example_common.h": "cfc3c392bf192ccf72e5dc2b0a02f5d91e41e44c2550d14d53bf57274224515c",
+    "cover-35-cow.png": "5806621a46f4ca4327a20de16081d175da53d656118ebd420348b81da47f5790",
+    "img-cow-pages.png": "9833c5f0e4b7a9da9731a08e74aa588031d4a95fe795147c4824408fb302bf01"
+  }
+}

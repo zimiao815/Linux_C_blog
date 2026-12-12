@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checks": {
+    "echo_args_compiles": true,
+    "variants_compiles": true,
+    "argv0_customizable": true,
+    "execv_array": true,
+    "execle_env_specified": true,
+    "execlp_path_search": true,
+    "inherit_compiles": true,
+    "env_inherited": true
+  },
+  "environment": {
+    "platform": "macOS-14.8.8-x86_64-i386-64bit-Mach-O",
+    "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)",
+    "flags": "-std=c17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow -O0 -g"
+  },
+  "records": {
+    "exec_variants_stdout": "argc = 3\nargv[0] = hello\nargv[1] = world\nargv[2] = 42\nGREETING = (not set)\nargc = 4\nargv[0] = ./echo_args\nargv[1] = a\nargv[2] = b\nargv[3] = c\nGREETING = (not set)\nargc = 2\nargv[0] = ./echo_args\nargv[1] = x\nGREETING = hello-from-env\nvia PATH\n",
+    "exec_inherit_env_stdout": "argc = 2\nargv[0] = ./echo_args\nargv[1] = inherit\nGREETING = inherited-from-parent\n"
+  }
+}

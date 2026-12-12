@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "checks": {
+    "success_compiles_without_warnings": true,
+    "success_output_matches": true,
+    "success_no_code_after_exec": true,
+    "fail_compiles_without_warnings": true,
+    "fail_returns_and_errno": true,
+    "fail_pid_unchanged": true,
+    "pid_compiles_without_warnings": true,
+    "pid_unchanged_across_exec": true
+  },
+  "environment": {
+    "platform": "macOS-14.8.8-x86_64-i386-64bit-Mach-O",
+    "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)",
+    "flags": "-std=c17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow -O0 -g"
+  },
+  "records": {
+    "success_demo_stdout": "child: before exec, pid = 95164\nreplaced\nparent: child exited with 0\n",
+    "fail_demo_stdout": "child: before exec, pid = 95380\nchild: exec failed, still pid = 95380\nexecl /nonexistent/program: No such file or directory\nparent: child exited with 7\n",
+    "pid_demo_stdout": "child: pid before exec = 95240\ninside sh: pid = 95240\ninside sh: PPID = 95239\n"
+  }
+}

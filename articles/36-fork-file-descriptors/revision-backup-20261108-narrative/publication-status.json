@@ -1,0 +1,16 @@
+{
+  "status": "draft_updated_and_verified",
+  "published": false,
+  "title": "fork 后，父子进程为什么共享文件偏移量？",
+  "verified_at": "2026-11-08T11:58:49.780938+00:00",
+  "local_article": "正文.md",
+  "draft_record": "wechat-draft.json",
+  "readback_record": "wechat-verification.json",
+  "experiment_platform": "macOS 14.8.8 x86_64 / Apple clang 16.0.0",
+  "linux_executed": false,
+  "next_topic": "exit 与 _exit",
+  "image_count": 3,
+  "body_image_method": "gpt-image-2",
+  "revision_record": "illustration-revision.json",
+  "last_revision": "补充 mode 枚举定义、默认值、--reopen 参数赋值及子进程片段上下文"
+}

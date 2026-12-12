@@ -1,0 +1,28 @@
+{
+  "jobs": [
+    {
+      "id": "20261107-134552-2a560f",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-fd-reopen-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“重新 open：读取位置独立”。左侧上下两个框“父进程 fd[3]”“子进程新 fd[3]”；上行箭头指向蓝框“struct file A / f_pos = 0 / f_inode”，下行箭头指向橙框“struct file B / f_pos = 2 / f_inode”；两个f_inode箭头汇合到右侧唯一框“同一个 ino…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/img-fd-reopen-ai.png",
+      "started_at": "2026-11-07T13:45:52Z",
+      "finished_at": "2026-11-07T13:46:23Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-134729-6441a2",
+      "status": "done",
+      "op": "generate",
+      "name": "img-fd-reopen-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“重新 open：读取位置独立”。左侧上下两个框“父进程 fd[3]”“子进程新 fd[3]”；上行箭头指向蓝框“struct file A / f_pos = 0 / f_inode”，下行箭头指向橙框“struct file B / f_pos = 2 / f_inode”；两个f_inode箭头汇合到右侧唯一框“同一个 ino…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/img-fd-reopen-ai.png",
+      "started_at": "2026-11-07T13:47:29Z",
+      "finished_at": "2026-11-07T13:47:53Z",
+      "error": null
+    }
+  ]
+}

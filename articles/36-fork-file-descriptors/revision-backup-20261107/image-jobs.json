@@ -1,0 +1,42 @@
+{
+  "jobs": [
+    {
+      "id": "20261107-064905-c5dc2c",
+      "status": "done",
+      "op": "generate",
+      "name": "cover-36-fd",
+      "prompt_preview": "中文 Linux C 技术公众号封面，最终 PNG，精确900×383，宽高比约2.35:1。深藏蓝纸感背景，主体居中。左侧蓝色进程窗口卡片和右侧橙色进程窗口卡片，都用清晰箭头指向中间下方同一张打开的文件卡片。文件卡片里有一条横向内容条和唯一一个可移动的书签标记，表达两个进程共享同一个读取进度。不要画成两份文件，不要两枚书签。干净、克制的技术编辑插画，手机可读。只允许两处文字，由AI直接生成：左下「进程基础 · 第 3 期」，右下水印「公众号·理解力笔记」。不放文章标题、代…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/cover-36-fd.png",
+      "started_at": "2026-11-07T06:49:05Z",
+      "finished_at": "2026-11-07T06:49:25Z",
+      "error": null
+    },
+    {
+      "id": "20261107-064905-fefe3c",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-fork-fd",
+      "prompt_preview": "生成中文技术对象关系图，米白底、深蓝字，蓝色代表父进程、橙色代表子进程，二维矩形与清楚箭头，约1400×1100，适合手机阅读。标题「fork 后：两份描述符表，一个打开文件描述」。图示时间是 fork 成功后且子进程尚未 close。 最上层标注「用户态」，左右分别为「父进程：fd = 3」「子进程：fd = 3」。水平虚线分隔，下面标注「内核态」。父进程箭头向下指向蓝框「files_struct」，再向下指向蓝框「fdtable」「fd[3]」。子进程同样向下指向独立橙…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/img-fork-fd.png",
+      "started_at": "2026-11-07T06:49:05Z",
+      "finished_at": "2026-11-07T06:49:36Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-065153-276d18",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-fork-fd",
+      "prompt_preview": "生成中文技术对象关系图，米白底、深蓝字，蓝色代表父进程、橙色代表子进程，二维矩形与清楚箭头，约1400×1100，适合手机阅读。标题「fork 后：两份描述符表，一个打开文件描述」。图示时间是 fork 成功后且子进程尚未 close。 最上层标注「用户态」，左右分别为「父进程：fd = 3」「子进程：fd = 3」。水平虚线分隔，下面标注「内核态」。父进程箭头向下指向蓝框「files_struct」，再向下指向蓝框「fdtable」「fd[3]」。子进程同样向下指向独立橙…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/img-fork-fd.png",
+      "started_at": "2026-11-07T06:51:53Z",
+      "finished_at": "2026-11-07T06:52:24Z",
+      "error": "API request failed"
+    }
+  ],
+  "cover_method": "gpt-image-2; resized without text overlay",
+  "diagram_method": "Pillow fallback after two HTTP 504 responses"
+}

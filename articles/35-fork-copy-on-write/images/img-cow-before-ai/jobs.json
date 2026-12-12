@@ -1,0 +1,16 @@
+{
+  "jobs": [
+    {
+      "id": "20261107-134552-28dbf4",
+      "status": "done",
+      "op": "generate",
+      "name": "img-cow-before-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“写入前：共用物理页”。左右分层：左侧上下两个独立框“父进程”“子进程”，各标“虚拟地址 0x1000”；每框向右连接各自的“PTE：只读”，两个PTE分别用箭头指向右侧唯一的“物理页 A / 值 10”。页表区域标注“各自的 mm_struct → pgd → 页表（省略中间层级）”。底部小字“普通匿名私有页；地址与页面均为示意”…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/img-cow-before-ai.png",
+      "started_at": "2026-11-07T13:45:52Z",
+      "finished_at": "2026-11-07T13:46:15Z",
+      "error": null
+    }
+  ]
+}

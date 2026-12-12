@@ -1,0 +1,122 @@
+{
+  "jobs": [
+    {
+      "id": "20261107-064905-c5dc2c",
+      "status": "done",
+      "op": "generate",
+      "name": "cover-36-fd",
+      "prompt_preview": "中文 Linux C 技术公众号封面，最终 PNG，精确900×383，宽高比约2.35:1。深藏蓝纸感背景，主体居中。左侧蓝色进程窗口卡片和右侧橙色进程窗口卡片，都用清晰箭头指向中间下方同一张打开的文件卡片。文件卡片里有一条横向内容条和唯一一个可移动的书签标记，表达两个进程共享同一个读取进度。不要画成两份文件，不要两枚书签。干净、克制的技术编辑插画，手机可读。只允许两处文字，由AI直接生成：左下「进程基础 · 第 3 期」，右下水印「公众号·理解力笔记」。不放文章标题、代…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/cover-36-fd.png",
+      "started_at": "2026-11-07T06:49:05Z",
+      "finished_at": "2026-11-07T06:49:25Z",
+      "error": null
+    },
+    {
+      "id": "20261107-064905-fefe3c",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-fork-fd",
+      "prompt_preview": "生成中文技术对象关系图，米白底、深蓝字，蓝色代表父进程、橙色代表子进程，二维矩形与清楚箭头，约1400×1100，适合手机阅读。标题「fork 后：两份描述符表，一个打开文件描述」。图示时间是 fork 成功后且子进程尚未 close。 最上层标注「用户态」，左右分别为「父进程：fd = 3」「子进程：fd = 3」。水平虚线分隔，下面标注「内核态」。父进程箭头向下指向蓝框「files_struct」，再向下指向蓝框「fdtable」「fd[3]」。子进程同样向下指向独立橙…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/img-fork-fd.png",
+      "started_at": "2026-11-07T06:49:05Z",
+      "finished_at": "2026-11-07T06:49:36Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-065153-276d18",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-fork-fd",
+      "prompt_preview": "生成中文技术对象关系图，米白底、深蓝字，蓝色代表父进程、橙色代表子进程，二维矩形与清楚箭头，约1400×1100，适合手机阅读。标题「fork 后：两份描述符表，一个打开文件描述」。图示时间是 fork 成功后且子进程尚未 close。 最上层标注「用户态」，左右分别为「父进程：fd = 3」「子进程：fd = 3」。水平虚线分隔，下面标注「内核态」。父进程箭头向下指向蓝框「files_struct」，再向下指向蓝框「fdtable」「fd[3]」。子进程同样向下指向独立橙…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/img-fork-fd.png",
+      "started_at": "2026-11-07T06:51:53Z",
+      "finished_at": "2026-11-07T06:52:24Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-134552-57b74d",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-fd-shared-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“继承 fd：共享读取位置”。左侧上下两个独立框“父进程”“子进程”，各有“files_struct → fdt → fdtable.fd[3]”。两个fd[3]的箭头汇合指向中间唯一的框“struct file / f_pos = 2 / f_inode”，其中f_inode箭头指向右侧唯一的“inode / 文件 ABCDEF”…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/img-fd-shared-ai.png",
+      "started_at": "2026-11-07T13:45:52Z",
+      "finished_at": "2026-11-07T13:46:23Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-134729-98158f",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-fd-shared-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“继承 fd：共享读取位置”。左侧上下两个独立框“父进程”“子进程”，各有“files_struct → fdt → fdtable.fd[3]”。两个fd[3]的箭头汇合指向中间唯一的框“struct file / f_pos = 2 / f_inode”，其中f_inode箭头指向右侧唯一的“inode / 文件 ABCDEF”…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/img-fd-shared-ai.png",
+      "started_at": "2026-11-07T13:47:29Z",
+      "finished_at": "2026-11-07T13:48:00Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-134830-c0a7b8",
+      "status": "done",
+      "op": "generate",
+      "name": "img-fd-shared-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“继承 fd：共享偏移”。父进程与子进程各一个独立框，框内均写“files_struct.fdt → fdtable.fd[3]”；两个框的箭头汇合到唯一的“struct file”框，框内“f_pos = 2”“f_inode”，f_inode指向右侧唯一inode框。底部“子进程已读 AB，尚未 close；父进程还未读”。",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/img-fd-shared-ai.png",
+      "started_at": "2026-11-07T13:48:30Z",
+      "finished_at": "2026-11-07T13:48:54Z",
+      "error": null
+    },
+    {
+      "id": "20261107-134552-2a560f",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-fd-reopen-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“重新 open：读取位置独立”。左侧上下两个框“父进程 fd[3]”“子进程新 fd[3]”；上行箭头指向蓝框“struct file A / f_pos = 0 / f_inode”，下行箭头指向橙框“struct file B / f_pos = 2 / f_inode”；两个f_inode箭头汇合到右侧唯一框“同一个 ino…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/img-fd-reopen-ai.png",
+      "started_at": "2026-11-07T13:45:52Z",
+      "finished_at": "2026-11-07T13:46:23Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-134729-6441a2",
+      "status": "done",
+      "op": "generate",
+      "name": "img-fd-reopen-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“重新 open：读取位置独立”。左侧上下两个框“父进程 fd[3]”“子进程新 fd[3]”；上行箭头指向蓝框“struct file A / f_pos = 0 / f_inode”，下行箭头指向橙框“struct file B / f_pos = 2 / f_inode”；两个f_inode箭头汇合到右侧唯一框“同一个 ino…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/img-fd-reopen-ai.png",
+      "started_at": "2026-11-07T13:47:29Z",
+      "finished_at": "2026-11-07T13:47:53Z",
+      "error": null
+    }
+  ],
+  "cover_method": "gpt-image-2; resized without text overlay",
+  "diagram_method": "gpt-image-2; two AI-generated body diagrams replace historical Pillow fallback",
+  "previous_diagram_method": "Pillow fallback after two HTTP 504 responses",
+  "active_body_images": [
+    {
+      "name": "img-fd-shared-ai",
+      "job_id": "20261107-134830-c0a7b8",
+      "file": "img-fd-shared-ai.png",
+      "method": "gpt-image-2 API generation; no programmatic drawing or text overlay",
+      "sha256": "ecc77aa1ba9136b2ec28207684900c37e54a9a7f46d63c1e6d28604f52e14fe0"
+    },
+    {
+      "name": "img-fd-reopen-ai",
+      "job_id": "20261107-134729-6441a2",
+      "file": "img-fd-reopen-ai.png",
+      "method": "gpt-image-2 API generation; no programmatic drawing or text overlay",
+      "sha256": "ab654287baf269e2291c9017d9f13641b5a747cbf51d91d6b05edbf19d52aac8"
+    }
+  ],
+  "superseded_body_images": [
+    "img-fork-fd.png"
+  ]
+}

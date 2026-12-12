@@ -1,0 +1,116 @@
+{
+  "jobs": [
+    {
+      "id": "20261107-142031-c8bbf4",
+      "status": "done",
+      "op": "generate",
+      "name": "img-direct-exit-ai",
+      "prompt_preview": "中文极简技术流程图，白底蓝橙配色，4:3，大字。标题“_exit：跳过 C 库收尾”。上区“用户态”只有 _exit 框，旁注“不执行 atexit、不刷新 stdio”。一条箭头向下到“内核态”，内写“终止进程”“关闭 fd”“释放地址空间”。右下水印“公众号·理解力笔记”。",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/img-direct-exit-ai.png",
+      "started_at": "2026-11-07T14:20:31Z",
+      "finished_at": "2026-11-07T14:20:52Z",
+      "error": null
+    },
+    {
+      "id": "20261107-142246-e07a19",
+      "status": "done",
+      "op": "generate",
+      "name": "img-direct-exit-ai",
+      "prompt_preview": "中文极简技术流程图，白底蓝橙配色，4:3，大字。标题“_exit：跳过 C 库收尾”。上区“用户态”只有 _exit 框，旁注“不执行 atexit、不刷新 stdio”。一条箭头向下到“内核态”的一个矩形框，框内分行写“终止进程”“关闭 fd；释放地址空间”。下区只有这一个框，内部禁止箭头，不表示回收先后顺序。右下水印“公众号·理解力笔记”。",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/img-direct-exit-ai.png",
+      "started_at": "2026-11-07T14:22:46Z",
+      "finished_at": "2026-11-07T14:23:06Z",
+      "error": null
+    },
+    {
+      "id": "20261107-141356-50d319",
+      "status": "done",
+      "op": "generate",
+      "name": "cover-37-exit",
+      "prompt_preview": "中文技术公众号封面，900×383，宽幅2.35:1，深藏蓝底，主体居中。两个并列的退出通道：左边通道先经过清单勾选和文件送出图标，再到出口；右边通道直接到同样的出口。扁平精致技术插画，蓝橙配色。画面只含两处文字：左下“进程基础 · 第 4 期”，右下“公众号·理解力笔记”。不要标题或其他文字。",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/cover-37-exit.png",
+      "started_at": "2026-11-07T14:13:56Z",
+      "finished_at": "2026-11-07T14:14:19Z",
+      "error": null
+    },
+    {
+      "id": "20261107-142030-74c261",
+      "status": "done",
+      "op": "generate",
+      "name": "img-exit-cleanup-ai",
+      "prompt_preview": "中文极简技术流程图，白底蓝橙配色，4:3，大字。标题“exit：先收尾，再退出”。上区“用户态”内一条纵向路径：exit → atexit 回调 → 刷新 stdio 缓冲 → _exit。下区“内核态”显示“终止进程，关闭 fd，释放地址空间”。箭头从上区流向下区。右下水印“公众号·理解力笔记”。",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/img-exit-cleanup-ai.png",
+      "started_at": "2026-11-07T14:20:30Z",
+      "finished_at": "2026-11-07T14:20:50Z",
+      "error": null
+    },
+    {
+      "id": "20261107-141357-c58e5c",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-exit-paths-ai",
+      "prompt_preview": "中文技术教学框图，白底蓝橙色，横向4:3，大字简洁。标题“exit 与 _exit 的退出路径”。上半区标“用户态”：左列 exit → atexit 回调 → 刷新并关闭 stdio → _exit；右列 _exit 直接向下，旁注“不调用回调，不刷新 stdio”。两列汇入下半区“内核态：终止进程”，其下“释放地址空间、关闭 fd、保留待回收状态”。底部小字“示意省略其他清理；回调正常返回”。右下水印“公众号·理解力笔记”。箭头不能从右列指向回调或stdio。",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/img-exit-paths-ai.png",
+      "started_at": "2026-11-07T14:13:57Z",
+      "finished_at": "2026-11-07T14:14:28Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-141557-9dead5",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-exit-paths-ai",
+      "prompt_preview": "中文技术教学框图，白底蓝橙色，横向4:3，大字简洁。标题“exit 与 _exit 的退出路径”。上半区标“用户态”：左列 exit → atexit 回调 → 刷新并关闭 stdio → _exit；右列 _exit 直接向下，旁注“不调用回调，不刷新 stdio”。两列汇入下半区“内核态：终止进程”，其下“释放地址空间、关闭 fd、保留待回收状态”。底部小字“示意省略其他清理；回调正常返回”。右下水印“公众号·理解力笔记”。箭头不能从右列指向回调或stdio。",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/img-exit-paths-ai.png",
+      "started_at": "2026-11-07T14:15:57Z",
+      "finished_at": "2026-11-07T14:16:28Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-141912-8cce7b",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-exit-paths-ai",
+      "prompt_preview": "白底蓝橙技术框图，中文大字，横4:3。标题“退出路径对比”。上区标“用户态”：左列 exit → atexit 回调 → stdio 刷新 → _exit；右列 _exit，注明“不调用回调、不刷新”。两列向下汇合到下区“内核态：终止进程”，其下“释放地址空间、关闭 fd”。右下角水印“公众号·理解力笔记”。各列箭头独立，不交叉。",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/37-exit-vs-_exit/img-exit-paths-ai.png",
+      "started_at": "2026-11-07T14:19:12Z",
+      "finished_at": "2026-11-07T14:19:43Z",
+      "error": "API request failed"
+    }
+  ],
+  "active_images": [
+    {
+      "name": "cover-37-exit",
+      "job_id": "20261107-141356-50d319",
+      "file": "cover-37-exit.png",
+      "sha256": "e7d1e9194af39da5ea0c1d7abaa62579e15796b95c1bf7c329d17e5e2f36459e"
+    },
+    {
+      "name": "img-exit-cleanup-ai",
+      "job_id": "20261107-142030-74c261",
+      "file": "img-exit-cleanup-ai.png",
+      "sha256": "6feeaf7561cf03d38f8196b4ad9bf94fc0dde5900f50441883d6d3f704e562cc"
+    },
+    {
+      "name": "img-direct-exit-ai",
+      "job_id": "20261107-142246-e07a19",
+      "file": "img-direct-exit-ai.png",
+      "sha256": "3e6122dbf9ba4140627a1ea5e9a4ea98945b3f80104c5e1fe7eb1b075353253b"
+    }
+  ],
+  "cover_method": "gpt-image-2; resized to 900x383 without text overlay; original archived",
+  "diagram_method": "gpt-image-2; no programmatic diagrams",
+  "rejected_image": {
+    "job_id": "20261107-142031-c8bbf4",
+    "archived_file": "images/_exit/rejected-order-arrows.png",
+    "reason": "Arrows between kernel cleanup items could imply an implementation order"
+  },
+  "recorded_at": "2026-11-07T14:23:45.993316+00:00"
+}

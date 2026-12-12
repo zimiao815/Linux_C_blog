@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "draft_id": "SJX3d8llAncCa7oc9Z2IAVU6eeZfqi9VFB6BQuZJR1MFEOlrx6cs-bozRzCz6PMO",
+  "preview_url": "https://mp.weixin.qq.com/cgi-bin/draft?action=preview&msg_id=SJX3d8llAncCa7oc9Z2IAVU6eeZfqi9VFB6BQuZJR1MFEOlrx6cs-bozRzCz6PMO",
+  "edit_url": "https://mp.weixin.qq.com/cgi-bin/draft?action=edit&msg_id=SJX3d8llAncCa7oc9Z2IAVU6eeZfqi9VFB6BQuZJR1MFEOlrx6cs-bozRzCz6PMO",
+  "title": "子进程已经退出，为什么还留着一个僵尸进程？",
+  "message": "文章已成功发布到草稿箱",
+  "operation": "created",
+  "saved_at": "2026-11-11T23:18:04.821792+00:00"
+}

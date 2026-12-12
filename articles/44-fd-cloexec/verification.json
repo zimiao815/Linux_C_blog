@@ -1,0 +1,19 @@
+{
+  "title": "FD_CLOEXEC 与描述符泄漏",
+  "env": "macOS 14.8.8 x86_64, Apple clang 16.0.0",
+  "compile": "cc -std=c17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow -O0 -g",
+  "note": "未在 Linux 主机实测；代码为标准 POSIX（O_CLOEXEC 需 POSIX.1-2008，Linux 2.6.23+），verify.py 可在 Linux 上直接复验",
+  "programs": [
+    {"file": "check_fd.c", "role": "被 exec 的程序，用 fcntl(fd, F_GETFD) 判断 fd 是否跨 exec 存活"},
+    {"file": "cloexec_demo.c", "role": "主程序，三种方式打开同一文件并 fork+exec check_fd"}
+  ],
+  "output": "fd1 = 3 (default), fd2 = 4 (fcntl FD_CLOEXEC), fd3 = 5 (O_CLOEXEC)\nfd 3: OPEN (inherited across exec)\nfd 4: CLOSED (not inherited)\nfd 5: CLOSED (not inherited)\n[default] ok\n[fcntl FD_CLOEXEC] ok\n[O_CLOEXEC] ok\n",
+  "conclusions": [
+    "默认（不设 FD_CLOEXEC）的 fd 跨 exec 保持打开",
+    "open 后 fcntl(fd, F_SETFD, FD_CLOEXEC) 的 fd 跨 exec 被关闭",
+    "open 时 O_CLOEXEC 的 fd 跨 exec 被关闭",
+    "fcntl F_GETFD 对已关闭的 fd 返回 -1 且 errno=EBADF"
+  ],
+  "checks": 6,
+  "all_pass": true
+}

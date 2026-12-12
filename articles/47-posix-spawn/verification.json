@@ -1,0 +1,16 @@
+{
+  "article": "posix_spawn 与程序启动",
+  "environment": "macOS 14.8.8 x86_64 (Apple clang 16.0.0)",
+  "note": "正文代码与输出均来自本机实际编译运行；未在 Linux 主机实测。重要平台差异：macOS 的 posix_spawn 在 exec 失败时直接返回错误码（如 ENOENT=2），而 Linux glibc 遵循 POSIX 字面规定返回 0 并让子进程 exit 127。verify.py 针对 macOS 行为断言。",
+  "checks": {
+    "compiles_without_warnings": true,
+    "redirect_child_exit_0": true,
+    "redirect_file_content": true,
+    "nonexistent_returns_enoent": true
+  },
+  "real_output": "child pid=47729 exited with 0\n[nonexistent] posix_spawn returned 2\n--- 重定向文件内容 ---\nhello from posix_spawn",
+  "platform_difference": {
+    "macos": "posix_spawn 启动不存在的程序返回 2 (ENOENT)，直接把 exec 错误码带回父进程",
+    "linux_glibc": "posix_spawn 返回 0（子进程创建成功），子进程以 127 退出，需 waitpid 发现"
+  }
+}

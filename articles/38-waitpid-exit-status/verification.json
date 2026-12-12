@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "checks": {
+    "main_compiles_without_warnings": true,
+    "main_exit_code_zero": true,
+    "main_stdout_matches_article": true,
+    "extra_compiles_without_warnings": true,
+    "extra_exit_256_is_0": true,
+    "extra_exit_257_is_1": true,
+    "extra_exit_minus1_is_255": true,
+    "extra_second_wait_echild": true,
+    "extra_sig_ign_echild": true,
+    "extra_eintr_without_sa_restart": true
+  },
+  "environment": {
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "compiler": "cc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+    "flags": "-std=c17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow -O0 -g"
+  },
+  "code_sha256": "9e873a0eaa5ba9c59bb9a9f71db8ce6c28110c4cdcaa7e50d065cf79803ffef5",
+  "main_stdout": "status=0x0300: exited, code=3\nstatus=0x000f: killed by signal 15\n",
+  "extra_stdout": "_exit(3)               raw=0x0300 exited code=3\n_exit(0)               raw=0x0000 exited code=0\n_exit(256)             raw=0x0000 exited code=0\n_exit(257)             raw=0x0100 exited code=1\n_exit(-1)              raw=0xff00 exited code=255\nraise(SIGTERM)         raw=0x000f signaled sig=15 core=0\nraise(SIGKILL)         raw=0x0009 signaled sig=9 core=0\nabort()                raw=0x0006 signaled sig=6 core=0\nfirst waitpid==pid: 1; second: ret=-1 errno=No child processes\nwaited b: ret==b 1 code=20 (a still running)\nwaited a: ret==a 1 code=10\ninterrupted: ret=-1 errno=Interrupted system call\nretry: ret==pid 1 code=7\nSA_RESTART: ret==pid 1 code=8\nSIG_IGN: ret=-1 errno=No child processes\n"
+}

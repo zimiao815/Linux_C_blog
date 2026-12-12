@@ -1,0 +1,53 @@
+{
+  "fetched_at": "2026-11-07T14:12:56.554670+00:00",
+  "sources": [
+    {
+      "name": "exit3",
+      "url": "https://man7.org/linux/man-pages/man3/exit.3.html",
+      "saved": true,
+      "characters": 6914
+    },
+    {
+      "name": "_exit2",
+      "url": "https://man7.org/linux/man-pages/man2/_exit.2.html",
+      "saved": true,
+      "characters": 4804
+    },
+    {
+      "name": "atexit3",
+      "url": "https://man7.org/linux/man-pages/man3/atexit.3.html",
+      "saved": true,
+      "characters": 5266
+    },
+    {
+      "name": "fork2",
+      "url": "https://man7.org/linux/man-pages/man2/fork.2.html",
+      "saved": true,
+      "characters": 12514
+    },
+    {
+      "name": "posix_exit",
+      "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/exit.html",
+      "saved": true,
+      "characters": 4861
+    },
+    {
+      "name": "posix__Exit",
+      "url": "https://pubs.opengroup.org/onlinepubs/9799919799/functions/_Exit.html",
+      "saved": true,
+      "characters": 15990
+    },
+    {
+      "name": "glibc_exit",
+      "url": "https://raw.githubusercontent.com/bminor/glibc/glibc-2.40/stdlib/exit.c",
+      "saved": true,
+      "characters": 4119
+    },
+    {
+      "name": "glibc__exit",
+      "url": "https://raw.githubusercontent.com/bminor/glibc/glibc-2.40/sysdeps/unix/sysv/linux/_exit.c",
+      "saved": true,
+      "characters": 1126
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "jobs": [
+    {
+      "id": "20261107-134552-ddd370",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-cow-after-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“写入后：映射分离”。上下两条不交叉的路径：上行“父进程 / 虚拟地址 0x1000” → “PTE：只读” → 蓝色“物理页 A / 值 10”；下行“子进程 / 虚拟地址 0x1000” → “PTE：可写” → 橙色“物理页 B / 值 99”。A到B画一条虚线箭头，标“复制原内容，再写入”。底部“写保护异常 → 内核复制并更…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/img-cow-after-ai.png",
+      "started_at": "2026-11-07T13:45:52Z",
+      "finished_at": "2026-11-07T13:46:23Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-134729-05a4e0",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-cow-after-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“写入后：映射分离”。上下两条不交叉的路径：上行“父进程 / 虚拟地址 0x1000” → “PTE：只读” → 蓝色“物理页 A / 值 10”；下行“子进程 / 虚拟地址 0x1000” → “PTE：可写” → 橙色“物理页 B / 值 99”。A到B画一条虚线箭头，标“复制原内容，再写入”。底部“写保护异常 → 内核复制并更…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/img-cow-after-ai.png",
+      "started_at": "2026-11-07T13:47:29Z",
+      "finished_at": "2026-11-07T13:48:00Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-134830-772a3c",
+      "status": "done",
+      "op": "generate",
+      "name": "img-cow-after-ai",
+      "prompt_preview": "生成清晰的中文技术教学图，横向4:3，白底，蓝橙双色，扁平矩形与明确单向箭头，大字少文字，禁止装饰性代码。右下角水印“公众号·理解力笔记”。标题“写入后：映射分离”。两行框图：父进程（地址0x1000）→ PTE只读 → 物理页A（值10）；子进程（地址0x1000）→ PTE可写 → 物理页B（值99）。底部三步“写保护异常 → 复制原页并更新映射 → 完成写入”。注明“需要复制时的示意；虚拟地址不变”。",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/35-fork-copy-on-write/img-cow-after-ai.png",
+      "started_at": "2026-11-07T13:48:30Z",
+      "finished_at": "2026-11-07T13:48:54Z",
+      "error": null
+    }
+  ]
+}

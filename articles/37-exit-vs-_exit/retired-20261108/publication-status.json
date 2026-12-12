@@ -1,0 +1,14 @@
+{
+  "status": "draft_created_and_verified",
+  "published": false,
+  "title": "子进程退出，该用 exit 还是 _exit？",
+  "verified_at": "2026-11-07T14:24:25.338666+00:00",
+  "local_article": "正文.md",
+  "draft_record": "wechat-draft.json",
+  "readback_record": "wechat-verification.json",
+  "experiment_platform": "macOS 14.8.8 x86_64 / Apple clang 16.0.0",
+  "linux_executed": false,
+  "image_count": 3,
+  "body_image_method": "gpt-image-2",
+  "next_topic": "fork 与重复输出"
+}

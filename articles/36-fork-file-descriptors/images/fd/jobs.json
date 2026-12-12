@@ -1,0 +1,28 @@
+{
+  "jobs": [
+    {
+      "id": "20261107-064905-fefe3c",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-fork-fd",
+      "prompt_preview": "生成中文技术对象关系图，米白底、深蓝字，蓝色代表父进程、橙色代表子进程，二维矩形与清楚箭头，约1400×1100，适合手机阅读。标题「fork 后：两份描述符表，一个打开文件描述」。图示时间是 fork 成功后且子进程尚未 close。 最上层标注「用户态」，左右分别为「父进程：fd = 3」「子进程：fd = 3」。水平虚线分隔，下面标注「内核态」。父进程箭头向下指向蓝框「files_struct」，再向下指向蓝框「fdtable」「fd[3]」。子进程同样向下指向独立橙…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/img-fork-fd.png",
+      "started_at": "2026-11-07T06:49:05Z",
+      "finished_at": "2026-11-07T06:49:36Z",
+      "error": "API request failed"
+    },
+    {
+      "id": "20261107-065153-276d18",
+      "status": "failed",
+      "op": "generate",
+      "name": "img-fork-fd",
+      "prompt_preview": "生成中文技术对象关系图，米白底、深蓝字，蓝色代表父进程、橙色代表子进程，二维矩形与清楚箭头，约1400×1100，适合手机阅读。标题「fork 后：两份描述符表，一个打开文件描述」。图示时间是 fork 成功后且子进程尚未 close。 最上层标注「用户态」，左右分别为「父进程：fd = 3」「子进程：fd = 3」。水平虚线分隔，下面标注「内核态」。父进程箭头向下指向蓝框「files_struct」，再向下指向蓝框「fdtable」「fd[3]」。子进程同样向下指向独立橙…",
+      "source_image": null,
+      "output_path": "/Users/zhaodan/my_obsidian/linux_c/linux_c_blog/articles/36-fork-file-descriptors/img-fork-fd.png",
+      "started_at": "2026-11-07T06:51:53Z",
+      "finished_at": "2026-11-07T06:52:24Z",
+      "error": "API request failed"
+    }
+  ]
+}

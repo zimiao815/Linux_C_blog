@@ -1,0 +1,16 @@
+来源：https://man7.org/linux/man-pages/man2/wait.2.html
+版本：Linux man-pages 6.19（页面 2026-06-05），抓取于 2026-11-11。下列为本文所依据的摘录。
+
+[DESCRIPTION] The waitpid() system call suspends execution of the calling thread until a child specified by pid argument has changed state. By default, waitpid() waits only for terminated children.
+[DESCRIPTION] In the case of a terminated child, performing a wait allows the system to release the resources associated with the child; if a wait is not performed, then the terminated child remains in a "zombie" state.
+[DESCRIPTION] pid > 0 meaning wait for the child whose process ID is equal to the value of pid.  pid == -1 meaning wait for any child process.
+[DESCRIPTION] (wait/waitpid block) until either a child changes state or a signal handler interrupts the call (assuming that system calls are not automatically restarted using the SA_RESTART flag of sigaction(2)).
+[DESCRIPTION] The status macros take the integer itself as an argument, not a pointer to it.
+[DESCRIPTION] WIFEXITED(wstatus): returns true if the child terminated normally, that is, by calling exit(3) or _exit(3), or by returning from main().
+[DESCRIPTION] WEXITSTATUS(wstatus): the least significant 8 bits of the status argument that the child specified in a call to exit(3) or _exit(3) or as the argument for a return statement in main(). This macro should be employed only if WIFEXITED returned true.
+[DESCRIPTION] WIFSIGNALED(wstatus): true if the child process was terminated by a signal. WTERMSIG(wstatus): the number of the signal that caused the child to terminate; only if WIFSIGNALED returned true.
+[DESCRIPTION] WIFSTOPPED(wstatus): possible only if the call was done using WUNTRACED or when the child is being traced.
+[RETURN VALUE] waitpid(): on success, returns the process ID of the child whose state has changed ... On failure, -1 is returned.
+[ERRORS] ECHILD (for waitpid()) The process specified by pid does not exist or is not a child of the calling process. (This can happen for one's own child if the action for SIGCHLD is set to SIG_IGN.)
+[ERRORS] EINTR  WNOHANG was not set and an unblocked signal or a SIGCHLD was caught; see signal(7).
+[NOTES] POSIX.1-2001 specifies that if the disposition of SIGCHLD is set to SIG_IGN or SA_NOCLDWAIT is set, then children that terminate do not become zombies and a call to wait() or waitpid() will block until all children have terminated, and then fail with errno set to ECHILD.

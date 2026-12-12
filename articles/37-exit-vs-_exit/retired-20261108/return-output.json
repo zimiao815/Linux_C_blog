@@ -1,0 +1,5 @@
+{
+  "stdout": "child output\n",
+  "stderr": "atexit callback\n",
+  "exit_status": 0
+}

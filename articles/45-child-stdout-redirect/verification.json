@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-19",
+  "platform": "macOS 14 (Apple clang 16)",
+  "note": "未在 Linux 主机实测；代码为标准 POSIX，可直接在 Linux 复验",
+  "checks": {
+    "say_hello_compiles": true,
+    "redirect_demo_compiles": true,
+    "no_redirect_prints_to_stdout": true,
+    "redirect_suppresses_terminal_output": true,
+    "file_contains_output": true,
+    "exit_code_zero": true
+  },
+  "run_output": "[no redirect] running say_hello:\nhello from exec'd program\n\n[redirect] running say_hello, stdout -> /tmp/child_out.txt:\n\n[redirect] content of /tmp/child_out.txt:\nhello from exec'd program\n"
+}
